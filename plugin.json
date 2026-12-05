@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "skill-forge",
+  "displayName": "Skill Forge",
+  "version": "1.0.0",
+  "description": "Convert Claude Code and Cursor skills into native plugins, optimize 20k token budgets, split 24KB files, and lint manifests.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /claude-to-agy to convert .claude skills and commands into a native plugin",
+    "Run /budget-doctor to check our skills against the 20,000-token customization budget",
+    "Run /skill-lint to validate plugin.json, SKILL.md limits, and script permissions"
+  ],
+  "author": {
+    "name": "gurodino",
+    "url": "https://github.com/gurodino"
+  },
+  "homepage": "https://github.com/gurodino/skill-forge",
+  "repository": "https://github.com/gurodino/skill-forge",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skill-converter",
+    "token-budget",
+    "linter",
+    "migration",
+    "plugin-builder",
+    "skills",
+    "developer-tools"
+  ]
+}

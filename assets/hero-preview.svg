@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D1E"/>
+    </linearGradient>
+    <linearGradient id="barOk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="580" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="578" rx="23" stroke="#334155" stroke-opacity="0.65" stroke-width="2"/>
+
+  <!-- Top Header -->
+  <rect x="28" y="24" width="1144" height="54" rx="14" fill="#11182B" stroke="#334155"/>
+  <circle cx="56" cy="51" r="7" fill="#FB7185"/>
+  <circle cx="78" cy="51" r="7" fill="#FBBF24"/>
+  <circle cx="100" cy="51" r="7" fill="#34D399"/>
+  <text x="128" y="56" fill="#F8FAFC" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700">Skill Forge · Claude / Cursor → Google Antigravity Native Plugin Converter &amp; 20k Token Doctor</text>
+
+  <!-- Left Box: Legacy Bloated Input -->
+  <rect x="28" y="98" width="470" height="450" rx="16" fill="#11182B" stroke="#FB7185" stroke-opacity="0.5"/>
+  <text x="52" y="132" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="12" font-weight="700">BEFORE · LEGACY .claude / .cursor REPOSITORY</text>
+  <rect x="52" y="150" width="422" height="66" rx="10" fill="#1E293B"/>
+  <text x="68" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13">.claude/commands/review-pr.md (38.4 KB)</text>
+  <text x="68" y="200" fill="#FB7185" font-family="Inter, sans-serif" font-size="12">✗ Truncated at 24 KB preload ceiling · Missing YAML frontmatter</text>
+
+  <rect x="52" y="230" width="422" height="66" rx="10" fill="#1E293B"/>
+  <text x="68" y="256" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13">.claude/skills/fullstack-mega/SKILL.md</text>
+  <text x="68" y="280" fill="#FBBF24" font-family="Inter, sans-serif" font-size="12">⚠ Verbose description (1,820 chars) · No negative triggers</text>
+
+  <rect x="52" y="310" width="422" height="66" rx="10" fill="#1E293B"/>
+  <text x="68" y="336" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13">.claude-plugin/plugin.json</text>
+  <text x="68" y="360" fill="#FB7185" font-family="Inter, sans-serif" font-size="12">✗ Invalid v1 schema · Forbidden brand prefix · chmod 0644 scripts</text>
+
+  <rect x="52" y="396" width="422" height="128" rx="12" fill="#2A121F" stroke="#FB7185" stroke-opacity="0.4"/>
+  <text x="70" y="426" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="12" font-weight="700">CUSTOMIZATION BUDGET OVERFLOW</text>
+  <text x="70" y="458" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="24" font-weight="800">26,410 / 20,000 tokens</text>
+  <rect x="70" y="474" width="386" height="10" rx="5" fill="#4C1D2F"/>
+  <rect x="70" y="474" width="386" height="10" rx="5" fill="#FB7185"/>
+  <text x="70" y="506" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="12">4 largest skills silently evicted to name-only entries!</text>
+
+  <!-- Center Forge Arrow -->
+  <circle cx="600" cy="320" r="44" fill="#1E1B4B" stroke="#38BDF8" stroke-width="3"/>
+  <text x="572" y="316" fill="#38BDF8" font-family="Inter, sans-serif" font-size="13" font-weight="800">FORGE</text>
+  <text x="580" y="336" fill="#FBBF24" font-family="Inter, sans-serif" font-size="18" font-weight="800">→</text>
+
+  <!-- Right Box: Compliant Antigravity Output -->
+  <rect x="702" y="98" width="470" height="450" rx="16" fill="#11182B" stroke="#34D399" stroke-opacity="0.55"/>
+  <text x="726" y="132" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="12" font-weight="700">AFTER · NATIVE GOOGLE ANTIGRAVITY PLUGIN v1</text>
+
+  <rect x="726" y="150" width="422" height="66" rx="10" fill="#1E293B"/>
+  <text x="742" y="176" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13">skills/review-pr/SKILL.md (6.2 KB) + references/</text>
+  <text x="742" y="200" fill="#34D399" font-family="Inter, sans-serif" font-size="12">✓ Auto-split under 24 KB · Progressive disclosure links added</text>
+
+  <rect x="726" y="230" width="422" height="66" rx="10" fill="#1E293B"/>
+  <text x="742" y="256" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13">skills/*/SKILL.md + agents/*.md</text>
+  <text x="742" y="280" fill="#34D399" font-family="Inter, sans-serif" font-size="12">✓ Concise triggers + "Don't use for..." negative boundaries</text>
+
+  <rect x="726" y="310" width="422" height="66" rx="10" fill="#1E293B"/>
+  <text x="742" y="336" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13">plugin.json (v1 Schema) + scripts/* (0755)</text>
+  <text x="742" y="360" fill="#34D399" font-family="Inter, sans-serif" font-size="12">✓ Passes agy plugin validate --strict · Marketplace Ready</text>
+
+  <rect x="726" y="396" width="422" height="128" rx="12" fill="#062E26" stroke="#34D399" stroke-opacity="0.45"/>
+  <text x="744" y="426" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="12" font-weight="700">OPTIMIZED CUSTOMIZATION BUDGET</text>
+  <text x="744" y="458" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="24" font-weight="800">2,180 / 20,000 tokens (10.9%)</text>
+  <rect x="744" y="474" width="386" height="10" rx="5" fill="#0F172A"/>
+  <rect x="744" y="474" width="68" height="10" rx="5" fill="url(#barOk)"/>
+  <text x="744" y="506" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="12">0 skills evicted · Dual-install ready (agy plugin + npx skills)</text>
+</svg>

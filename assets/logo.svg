@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="60" y1="56" x2="196" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <!-- 1:1 squircle with ~11% transparent margin -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="url(#bg)" stroke="url(#spark)" stroke-width="5"/>
+  <!-- Forge Anvil Silhouette -->
+  <path d="M70 144H186L172 164H152L160 188H96L104 164H78L70 144Z" fill="#38BDF8" fill-opacity="0.9"/>
+  <path d="M62 128H198C194 140 182 144 170 144H86C74 144 65 138 62 128Z" fill="#E0F2FE"/>
+  <!-- Conversion Arrows & Spark Star -->
+  <path d="M92 92L114 110L92 120" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 92L142 110L164 120" stroke="#A78BFA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 58L135 78L155 85L135 92L128 112L121 92L101 85L121 78Z" fill="#FBBF24"/>
+</svg>
